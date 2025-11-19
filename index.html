@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolución de Internet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <div class="container">
+        <h1 class="title">Evolución de Internet</h1>
+        
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Buscar en la línea del tiempo...">
+            <button id="search-btn" class="control-btn">🔍</button>
+        </div>
+        
+        <div class="controls">
+            <button id="zoom-in" class="control-btn">+</button>
+            <button id="zoom-out" class="control-btn">-</button>
+            <span class="zoom-level">100%</span>
+        </div>
+        
+        <div class="timeline-container">
+            <div class="timeline-indicator">
+                <div class="indicator-line"></div>
+                <div class="indicator-marker"></div>
+            </div>
+            
+            <div class="timeline" id="timeline">
+                <!-- Los eventos se generarán con JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
